@@ -1,0 +1,39 @@
+## Sample Successful Order Log Entries
+## Extracted from logs/trading_bot.log as proof of working order placement.
+## Contains: MARKET BUY, LIMIT BUY, LIMIT SELL, MARKET SELL, and STOP_LIMIT BUY orders.
+## ──────────────────────────────────────────────────────────────────────────────
+
+## ── 1. MARKET BUY Order (Order ID: 18734073777) ─────────────────────────────
+2026-07-03 19:49:00 | INFO | bot.client | Initializing Binance Futures Testnet client
+2026-07-03 19:49:01 | INFO | bot.orders | Placing MARKET BUY order: symbol=BTCUSDT qty=0.001
+2026-07-03 19:49:01 | INFO | bot.client | >>> Outgoing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 19:49:01 | INFO | bot.client | <<< API response: {'orderId': 18734073777, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ834e3e34ea3d7143277c89', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783088342702}
+2026-07-03 19:49:01 | INFO | bot.orders | Parsed MARKET order result: {'orderId': 18734073777, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': 'N/A'}
+
+## ── 2. LIMIT BUY Order (Order ID: 18734166003) ──────────────────────────────
+2026-07-03 19:49:28 | INFO | bot.client | Initializing Binance Futures Testnet client
+2026-07-03 19:49:28 | INFO | bot.orders | Placing LIMIT BUY order: symbol=BTCUSDT qty=0.001 price=50000.0
+2026-07-03 19:49:28 | INFO | bot.client | >>> Outgoing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 50000.0}
+2026-07-03 19:49:29 | INFO | bot.client | <<< API response: {'orderId': 18734166003, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ4341793a6564daf74b2d32', 'price': '50000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783088370185}
+2026-07-03 19:49:29 | INFO | bot.orders | Parsed LIMIT order result: {'orderId': 18734166003, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': 'N/A'}
+
+## ── 3. LIMIT SELL Order (Order ID: 18735177443) ─────────────────────────────
+2026-07-03 19:55:16 | INFO | bot.client | Initializing Binance Futures Testnet client
+2026-07-03 19:55:17 | INFO | bot.orders | Placing LIMIT SELL order: symbol=BTCUSDT qty=0.001 price=120000.0
+2026-07-03 19:55:17 | INFO | bot.client | >>> Outgoing order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 120000.0}
+2026-07-03 19:55:18 | INFO | bot.client | <<< API response: {'orderId': 18735177443, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ67b5be2ab7a7195fd68827', 'price': '120000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783088719007}
+2026-07-03 19:55:18 | INFO | bot.orders | Parsed LIMIT order result: {'orderId': 18735177443, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': 'N/A'}
+
+## ── 4. MARKET SELL Order (Order ID: 18735195189) ────────────────────────────
+2026-07-03 19:55:22 | INFO | bot.client | Initializing Binance Futures Testnet client
+2026-07-03 19:55:23 | INFO | bot.orders | Placing MARKET SELL order: symbol=BTCUSDT qty=0.001
+2026-07-03 19:55:23 | INFO | bot.client | >>> Outgoing order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 19:55:24 | INFO | bot.client | <<< API response: {'orderId': 18735195189, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ99dab3723b83995fadf089', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783088725086}
+2026-07-03 19:55:24 | INFO | bot.orders | Parsed MARKET order result: {'orderId': 18735195189, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': 'N/A'}
+
+## ── 5. STOP_LIMIT BUY Order [Bonus] (Algo ID: 1000000123765883) ─────────────
+2026-07-03 19:56:19 | INFO | bot.client | Initializing Binance Futures Testnet client
+2026-07-03 19:56:20 | INFO | bot.orders | Placing STOP_LIMIT BUY order: symbol=BTCUSDT qty=0.001 price=130000.0 stopPrice=129000.0
+2026-07-03 19:56:20 | INFO | bot.client | >>> Outgoing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 130000.0, 'stopPrice': 129000.0}
+2026-07-03 19:56:20 | INFO | bot.client | <<< API response: {'algoId': 1000000123765883, 'clientAlgoId': 'x-Cb7ytekJbdd7c8e053c845ebd0c15', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0010', 'algoStatus': 'NEW', 'triggerPrice': '129000.00', 'price': '130000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783088781639, 'updateTime': 1783088781639, 'triggerTime': 0, 'goodTillDate': 0}
+2026-07-03 19:56:20 | INFO | bot.orders | Parsed STOP_LIMIT order result: {'orderId': 1000000123765883, 'status': 'NEW', 'executedQty': '0', 'avgPrice': 'N/A'}

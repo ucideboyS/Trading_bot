@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+
+# Virtual environment
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Log files (full run history is local-only)
+logs/*.log
+
+# Keep sample log for submission
+!logs/sample_success.log
