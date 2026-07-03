@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Binance Futures Testnet -- CLI Trading Bot
 
 A Python 3 command-line trading bot that places **MARKET**, **LIMIT**, and
@@ -183,3 +184,6 @@ Trading_bot/
 - **Single order at a time** -- no batch ordering, no order management (cancel/modify)
 - **GTC for LIMIT and STOP_LIMIT orders** -- these orders use Good-Til-Cancelled time-in-force
 - **Python 3.10+** -- uses `float | None` union syntax (PEP 604)
+=======
+# Trading_bot
+>>>>>>> 1051f98890433d733d905bc954e0bd990159a988
